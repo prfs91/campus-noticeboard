@@ -12,8 +12,10 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "test": "vitest run",
     "lint": "oxlint",
-    "formatar": "prettier --write ."
+    "formatar": "prettier --write .",
+    "conferir": "tsc --noEmit && oxlint && prettier --check . && vitest run"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -27,7 +29,8 @@
     "oxlint": "^1.100.0",
     "prettier": "^3.10.3",
     "typescript": "^7.1.2",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "author": "Pamella Roberta Ferreira da Silva (https://github.com/prfs91)",
   "repository": {
