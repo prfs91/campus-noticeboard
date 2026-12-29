@@ -1,0 +1,19 @@
+# O Git guarda e entrega os textos sempre com quebra de linha LF.
+# Sem isto, clonar no Windows muda os arquivos e o Prettier acusa erro em todos.
+* text=auto eol=lf
+
+# O prompt do Windows só entende CRLF.
+*.bat text eol=crlf
+
+# Arquivos que não são texto: o Git não tenta comparar linha a linha.
+*.webp binary
+*.png binary
+*.woff2 binary
+*.pdf binary
+*.jar binary
+
+# Gerados por comando. Ficam recolhidos na revisão e fora da conta de linguagens do GitHub.
+package-lock.json linguist-generated
+src/assistant/model.json linguist-generated
+src/services/referenceData.json linguist-generated
+src/services/demoMetrics.json linguist-generated
