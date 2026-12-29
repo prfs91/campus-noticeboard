@@ -1,0 +1,23 @@
+node_modules
+dist
+dist-demo
+# Senhas e chaves: ficam só no computador de cada pessoa, em qualquer pasta
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+*.log
+.DS_Store
+supabase/.temp
+supabase/.branches
+# Cópias do banco têm dados pessoais
+backup*.sql
+*.dump
