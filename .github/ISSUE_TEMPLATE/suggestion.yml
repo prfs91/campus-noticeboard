@@ -1,0 +1,21 @@
+name: Tenho uma sugestão
+description: Uma ideia para melhorar o mural
+labels: [sugestão]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: "Qual é a ideia?"
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: "Que problema ela resolve?"
+      description: Uma situação real do curso ajuda muito.
+  - type: checkboxes
+    id: ajudar
+    attributes:
+      label: "Quer ajudar?"
+      options:
+        - label: Posso tentar programar isso, com orientação
