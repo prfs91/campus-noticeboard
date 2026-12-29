@@ -1,0 +1,20 @@
+{
+  "name": "campus-noticeboard",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Mural FECOMP: mural, agenda e ajuda de um curso, com pipeline de dados e LGPD desde o projeto.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "author": "Pamella Roberta Ferreira da Silva (https://github.com/prfs91)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prfs91/campus-noticeboard.git"
+  }
+}
