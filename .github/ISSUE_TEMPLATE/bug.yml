@@ -1,0 +1,34 @@
+name: Algo não funciona
+description: Conte um erro do site, do app ou da extensão
+labels: [erro]
+body:
+  - type: markdown
+    attributes:
+      value: Esta página é pública. Não escreva matrícula, telefone, e-mail nem cole imagem com dados de alguém.
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: "O que aconteceu?"
+      description: E o que você esperava ver.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+      placeholder: "1. Abri a Agenda\n2. Toquei em Anotar\n3. ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: "Onde?"
+      options:
+        - Site no computador
+        - Site no celular
+        - App Android
+        - App iPhone
+        - Extensão do Chrome
+        - Código ou instalação
+    validations:
+      required: true
