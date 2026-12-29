@@ -1,0 +1,14 @@
+# Avisa quando uma biblioteca tem versão nova ou falha de segurança.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      menores: { update-types: [minor, patch] }
+  - package-ecosystem: pip
+    directories: [/data-pipeline, /ml]
+    schedule: { interval: monthly }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
