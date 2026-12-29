@@ -8,7 +8,7 @@ body:
   - type: textarea
     id: aconteceu
     attributes:
-      label: "O que aconteceu?"
+      label: 'O que aconteceu?'
       description: E o que você esperava ver.
     validations:
       required: true
@@ -22,7 +22,7 @@ body:
   - type: dropdown
     id: onde
     attributes:
-      label: "Onde?"
+      label: 'Onde?'
       options:
         - Site no computador
         - Site no celular
