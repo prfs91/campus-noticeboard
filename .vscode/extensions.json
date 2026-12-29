@@ -1,0 +1,25 @@
+{
+  // O VS Code oferece estas extensões para quem abrir a pasta do projeto.
+  "recommendations": [
+    // Código igual para todo mundo
+    "editorconfig.editorconfig",
+    "esbenp.prettier-vscode",
+    "oxc.oxc-vscode",
+    "usernamehw.errorlens",
+    // Git e GitHub
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    "github.vscode-github-actions",
+    // Testes
+    "vitest.explorer",
+    "ms-playwright.playwright",
+    // Dados e servidor
+    "ms-python.python",
+    "charliermarsh.ruff",
+    "denoland.vscode-deno",
+    "ms-azuretools.vscode-docker",
+    // Textos em português
+    "streetsidesoftware.code-spell-checker",
+    "streetsidesoftware.code-spell-checker-portuguese-brazilian"
+  ]
+}

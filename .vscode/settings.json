@@ -1,0 +1,31 @@
+{
+  // Valem só dentro deste projeto, para todas as pessoas que abrirem a pasta.
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "editor.rulers": [120],
+  "files.eol": "\n",
+
+  // Python tem o próprio formatador.
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.tabSize": 4
+  },
+  // SQL não tem formatador no projeto: salvar não muda nada.
+  "[sql]": {
+    "editor.formatOnSave": false
+  },
+
+  // As funções do servidor rodam em Deno. O resto do projeto, não.
+  "deno.enablePaths": ["supabase/functions"],
+
+  // Corretor nos dois idiomas do projeto: pastas em inglês, textos em português.
+  "cSpell.language": "en,pt,pt_BR",
+
+  // Pastas geradas: fora da busca, para achar só o que alguém escreveu.
+  "search.exclude": {
+    "**/dist*": true,
+    "package-lock.json": true,
+    "src/assistant/model.json": true
+  }
+}
