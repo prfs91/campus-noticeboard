@@ -118,3 +118,228 @@ svg.lucide {
   height: 1.25rem;
   flex: none;
 }
+
+button,
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1.5px solid var(--borda-campo);
+  border-radius: 8px;
+  background: var(--fundo);
+  color: var(--tinta);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover,
+.botao:hover {
+  background: var(--painel);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+button[aria-pressed='true'] {
+  border-color: var(--tinta);
+}
+.principal {
+  background: var(--acao);
+  border-color: var(--acao);
+  color: var(--acao-tinta);
+}
+.principal:hover {
+  background: color-mix(in srgb, var(--acao) 86%, var(--fundo));
+}
+.discreto {
+  border-color: transparent;
+  background: none;
+  padding-inline: 0.75rem;
+}
+.perigo {
+  background: var(--erro);
+  border-color: var(--erro);
+  color: var(--fundo);
+}
+.perigo:hover {
+  background: color-mix(in srgb, var(--erro) 86%, var(--tinta));
+}
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+}
+main:focus {
+  outline: none;
+}
+
+input:not([type='checkbox'], [type='radio']),
+select,
+textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid var(--borda-campo);
+  border-radius: 8px;
+  background: var(--fundo);
+  color: var(--tinta);
+  font: inherit;
+}
+textarea {
+  resize: vertical;
+}
+input::placeholder {
+  color: var(--tinta-2);
+  opacity: 1;
+}
+[aria-invalid='true'] {
+  border-color: var(--erro) !important;
+}
+input[type='checkbox'] {
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0;
+  flex: none;
+  accent-color: var(--acao);
+}
+
+form {
+  display: grid;
+  gap: 1.25rem;
+}
+form > button,
+form > .acoes {
+  justify-self: start;
+}
+.campo {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+}
+.campo > span,
+legend {
+  font-weight: 600;
+}
+legend {
+  padding: 0;
+}
+.erro-campo {
+  color: var(--erro);
+  font-style: normal;
+  font-weight: 600;
+}
+.nota {
+  color: var(--tinta-2);
+  max-width: 65ch;
+}
+.marcar {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+.marcar small {
+  display: block;
+}
+.lado-a-lado {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+.tres {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+}
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.opcoes legend {
+  margin-bottom: 0.5rem;
+}
+.opcoes > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.opcoes label {
+  position: relative;
+  cursor: pointer;
+}
+.opcoes input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.opcoes label > span {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 1.5px solid var(--borda-campo);
+  border-radius: 8px;
+  font-weight: 600;
+}
+.opcoes label:hover > span {
+  background: var(--painel);
+}
+.opcoes input:checked + span {
+  background: var(--acao);
+  border-color: var(--acao);
+  color: var(--acao-tinta);
+}
+.opcoes input:focus-visible + span {
+  outline: 3px solid var(--link);
+  outline-offset: 2px;
+}
+.blocos > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+}
+.blocos label > span {
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  padding: 0.7rem 0.9rem;
+}
+.blocos input:checked + span small {
+  color: inherit;
+}
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.pular {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 10;
+  background: var(--fundo);
+  padding: 0.75rem 1rem;
+}
+.pular:focus {
+  top: 1rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
