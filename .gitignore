@@ -21,3 +21,5 @@ supabase/.branches
 # Cópias do banco têm dados pessoais
 backup*.sql
 *.dump
+# Rascunhos locais
+scratch/
