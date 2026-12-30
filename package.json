@@ -18,6 +18,7 @@
     "conferir": "tsc --noEmit && oxlint && prettier --check . && vitest run"
   },
   "dependencies": {
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
