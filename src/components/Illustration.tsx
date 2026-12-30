@@ -1,3 +1,8 @@
+/**
+ * Desenho da tela de entrada, feito em SVG dentro do React.
+ * Não é imagem baixada: pesa pouco, não perde nitidez e muda por código.
+ */
+
 /** Um cabo chato sai de um conector e chega a três lugares: celular, computador e agenda. */
 export function Ilustracao() {
   const cores = ['#fca200', '#fca200', '#6a45ff', '#6a45ff', '#1fd696', '#1fd696'];
