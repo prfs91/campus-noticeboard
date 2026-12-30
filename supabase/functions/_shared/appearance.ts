@@ -1,3 +1,9 @@
+/**
+ * Aparência do app: nome, frases, cores e imagens.
+ * Tudo aqui é valor padrão, e o CA pode trocar em Gestão > Configurações.
+ * Fica em _shared porque o servidor também usa: o e-mail de resumo sai com o nome e as cores escolhidas.
+ */
+
 export interface Aparencia {
   nomeApp: string;
   chamada: string;

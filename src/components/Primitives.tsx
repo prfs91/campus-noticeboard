@@ -1,3 +1,8 @@
+/**
+ * Peças que aparecem em todas as telas: marca, janela, opções, aviso de lista vazia e tabela que rola.
+ * Cada uma já resolve teclado e leitor de tela, para nenhuma tela precisar pensar nisso de novo.
+ */
+
 import { useEffect, useRef, type ReactNode } from 'react';
 import { X } from 'lucide-react';
 
